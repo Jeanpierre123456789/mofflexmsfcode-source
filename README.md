@@ -8,7 +8,7 @@
 
 Dedicado a aprender y compartir conocimientos en programacion y tecnologia para reforzando lo que aprendido en proyectos propios , Actualmente enfocado en desarrollo web y bases de datos.
 
-Estudiante de Ingeniería de Sistemas (9no ciclo) 
+Estudiante de Ingeniería de Sistemas 9no ciclo 
 
 ## Tecnologías
 
